@@ -1,0 +1,36 @@
+{
+  "name": "HomeBase 2",
+  "slug": "homebase-2-0361",
+  "appType": "native_apk",
+  "platforms": [
+    "android",
+    "ios_pwa"
+  ],
+  "version": "1.0.0",
+  "versionCode": 1,
+  "category": "family",
+  "price": "Free",
+  "description": "A warm, tactile family walkie-talkie: hold the amber push-to-talk button to trade 15-second voice clips and one-tap Quick Pings across phones sharing a 6-character Family Room code, with real delivery status and an Offline Demo mode. Full s",
+  "distribution": "private_release_gated",
+  "releaseTag": "v1.0.0",
+  "binaryName": "homebase-2-0361.apk",
+  "pricing": "Free",
+  "networkAllow": [
+    "https://tinkercraft.xyz"
+  ],
+  "screenshots": [
+    "screenshots/1.png",
+    "screenshots/2.png",
+    "screenshots/3.png",
+    "screenshots/4.png",
+    "screenshots/5.png"
+  ],
+  "kidSafe": false,
+  "audience": "general",
+  "notKidSafe": true,
+  "capabilities": {
+    "storage": true,
+    "microphone": true
+  },
+  "ownerPrivyIdSha256": "3bf850fc81ee6304de2840737f4ed165e2752a9bd4200bc33799b83540ed088c"
+}
